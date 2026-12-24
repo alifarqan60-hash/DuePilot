@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="100" viewBox="0 0 440 100" role="img" aria-label="DuePilot brand">
+  <rect x="4" y="4" width="92" height="92" rx="27" fill="#64e0bd"/>
+  <path d="M50 20 80 50 50 80 20 50Z" fill="#14213b"/>
+  <path d="M50 34 66 50 50 66 34 50Z" fill="#64e0bd"/>
+  <text x="118" y="66" font-family="Segoe UI,Arial,sans-serif" font-size="57" font-weight="700" letter-spacing="-3" fill="#14213b">DuePilot</text>
+</svg>

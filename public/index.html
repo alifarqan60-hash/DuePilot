@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#14213b"><title>DuePilot | Receivables workspace</title><link rel="stylesheet" href="/styles.css"></head>
+<style>.viewlinks{display:flex;gap:6px}.viewlinks a{padding:7px 12px;border:1px solid #d5deeb;border-radius:8px;font-size:13px;font-weight:650;color:#355376}.viewlinks a.selected{background:#245bd7;color:white;border-color:#245bd7}</style>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <a class="brand" href="/"><span class="brandmark">◈</span><span>DuePilot<small>WORKSPACE</small></span></a>
+    <div class="navlabel">MAIN MENU</div><nav id="navigation"></nav>
+    <div class="sidebottom"><a href="/welcome">Product website ↗</a><div class="profile"><span class="avatar">NS</span><span id="businessName">Workspace<small>Business workspace</small></span></div></div>
+  </aside>
+  <div class="workspace"><header class="topbar"><div class="crumb">Workspace <span>/</span> <b id="crumb">Overview</b></div><div class="viewlinks"><a href="/?view=admin" id="adminLink">Admin view</a><a href="/?view=viewer" id="viewerLink">Viewer view</a></div></header>
+  <main id="content"><div class="loading">Loading workspace…</div></main></div>
+</div>
+<div id="dialog"></div><div id="toast" role="status" aria-live="polite"></div>
+<script src="/app.js" defer></script>
+</body></html>

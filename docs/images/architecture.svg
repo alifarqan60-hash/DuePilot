@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-label="DuePilot application architecture">
+  <rect width="1000" height="280" rx="18" fill="#f4f6fa"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="28" y="36" fill="#537096" font-size="12" letter-spacing="2" font-weight="700">APPLICATION ARCHITECTURE</text>
+    <g fill="white" stroke="#d6e0ed" stroke-width="2">
+      <rect x="28" y="77" width="264" height="148" rx="15"/>
+      <rect x="368" y="77" width="264" height="148" rx="15"/>
+      <rect x="708" y="77" width="264" height="148" rx="15"/>
+    </g>
+    <rect x="28" y="77" width="264" height="8" rx="4" fill="#64e0bd"/>
+    <rect x="368" y="77" width="264" height="8" rx="4" fill="#245bd7"/>
+    <rect x="708" y="77" width="264" height="8" rx="4" fill="#e6a33c"/>
+    <g fill="#17253b" font-size="22" font-weight="700">
+      <text x="48" y="121">Browser workspace</text><text x="388" y="121">Node.js API</text><text x="728" y="121">SQLite</text>
+    </g>
+    <g fill="#60728a" font-size="15">
+      <text x="48" y="155">HTML, CSS and JavaScript</text><text x="48" y="180">Dashboard and forms</text>
+      <text x="388" y="155">TypeScript HTTP routes</text><text x="388" y="180">Stripe and Resend adapters</text>
+      <text x="728" y="155">Invoices and payments</text><text x="728" y="180">Follow-up history</text>
+    </g>
+    <g stroke="#54729a" stroke-width="2.5" fill="none"><path d="M301 150h57m-9-7 9 7-9 7"/><path d="M641 150h57m-9-7 9 7-9 7"/></g>
+    <text x="28" y="255" fill="#60728a" font-size="13">Local single-workspace deployment · External providers are optional</text>
+  </g>
+</svg>

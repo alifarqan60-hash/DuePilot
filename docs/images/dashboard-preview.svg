@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-label="Illustrated DuePilot dashboard preview">
+  <defs>
+    <linearGradient id="hero" x2="1" y2="1"><stop stop-color="#173665"/><stop offset="1" stop-color="#2776c1"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#20365c" flood-opacity=".08"/></filter>
+  </defs>
+  <rect width="1200" height="720" fill="#f4f6fa"/>
+  <rect width="215" height="720" fill="#14213b"/>
+  <rect x="20" y="25" width="40" height="40" rx="12" fill="#64e0bd"/>
+  <path d="M40 32 53 45 40 58 27 45Z" fill="#14213b"/>
+  <path d="M40 38 47 45 40 52 33 45Z" fill="#64e0bd"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="70" y="49" fill="white" font-size="25" font-weight="700">DuePilot</text>
+    <text x="22" y="112" fill="#91a4c1" font-size="11" font-weight="700" letter-spacing="2">MAIN MENU</text>
+    <rect x="14" y="132" width="187" height="43" rx="10" fill="#304567"/>
+    <g font-size="16" font-weight="600" fill="#c4d1e4">
+      <text x="35" y="160" fill="white">Overview</text><text x="35" y="212">Invoices</text>
+      <text x="35" y="262">Follow-ups</text><text x="35" y="312">Settings</text>
+    </g>
+    <rect x="215" width="985" height="58" fill="white"/>
+    <text x="245" y="36" font-size="14" fill="#60728a">Workspace / Overview</text>
+    <rect x="1010" y="13" width="155" height="32" rx="9" fill="#e7effc"/>
+    <text x="1027" y="34" font-size="13" font-weight="600" fill="#245bd7">Admin view</text>
+    <text x="245" y="99" fill="#537096" font-size="11" letter-spacing="1.5" font-weight="700">RECEIVABLES WORKSPACE</text>
+    <text x="245" y="140" fill="#17253b" font-size="36" font-weight="700" letter-spacing="-1.5">Receivables overview</text>
+    <text x="245" y="165" fill="#60728a" font-size="14">Invoice and payment operations</text>
+    <rect x="1002" y="112" width="163" height="42" rx="10" fill="#245bd7"/>
+    <text x="1025" y="139" fill="white" font-size="16" font-weight="700">+ New invoice</text>
+    <rect x="245" y="186" width="920" height="122" rx="17" fill="url(#hero)"/>
+    <circle cx="1110" cy="196" r="83" fill="none" stroke="#ffffff" stroke-opacity=".12" stroke-width="21"/>
+    <text x="271" y="215" fill="#b9ddff" font-size="11" letter-spacing="1.5" font-weight="700">PAYMENT OPERATIONS</text>
+    <text x="271" y="251" fill="white" font-size="26" font-weight="700">Keep your cash flow moving</text>
+    <text x="271" y="278" fill="#d3e4ff" font-size="14">Track balances and prioritize client follow-ups.</text>
+    <g filter="url(#shadow)" fill="white" stroke="#dfe6ef">
+      <rect x="245" y="326" width="218" height="109" rx="15"/><rect x="479" y="326" width="218" height="109" rx="15"/>
+      <rect x="713" y="326" width="218" height="109" rx="15"/><rect x="947" y="326" width="218" height="109" rx="15"/>
+      <rect x="245" y="454" width="443" height="238" rx="15"/><rect x="704" y="454" width="461" height="238" rx="15"/>
+    </g>
+    <g font-size="13" font-weight="600" fill="#546982">
+      <text x="263" y="355">Outstanding</text><text x="497" y="355">Overdue</text>
+      <text x="731" y="355">Due in 7 days</text><text x="965" y="355">Received</text>
+    </g>
+    <g font-size="27" font-weight="700" letter-spacing="-1">
+      <text x="263" y="395" fill="#17253b">$13,450</text><text x="497" y="395" fill="#b34235">$8,800</text>
+      <text x="731" y="395" fill="#17253b">$3,200</text><text x="965" y="395" fill="#087b60">$2,100</text>
+    </g>
+    <g font-size="21" font-weight="700" fill="#17253b"><text x="265" y="489">Receivables aging</text><text x="724" y="489">Follow-up queue</text></g>
+    <g font-size="13" fill="#60728a"><text x="265" y="513">Unpaid balance by time past due</text><text x="724" y="513">Oldest overdue invoices first</text></g>
+    <g fill="#edf1f7"><rect x="265" y="546" width="400" height="9" rx="5"/><rect x="265" y="587" width="400" height="9" rx="5"/><rect x="265" y="628" width="400" height="9" rx="5"/></g>
+    <rect x="265" y="546" width="138" height="9" rx="5" fill="#3577df"/><rect x="265" y="587" width="262" height="9" rx="5" fill="#e6a33c"/>
+    <g fill="#f4f6fa" stroke="#dfe6ef"><rect x="724" y="531" width="420" height="56" rx="9"/><rect x="724" y="599" width="420" height="56" rx="9"/></g>
+    <g font-size="15" font-weight="700" fill="#17253b"><text x="738" y="555">Atlas Interiors</text><text x="738" y="623">Harbor Retail</text></g>
+    <g font-size="12" fill="#60728a"><text x="738" y="574">INV-1048 · 24 days late</text><text x="738" y="642">INV-1049 · 12 days late</text></g>
+    <text x="1080" y="565" fill="#245bd7" font-size="14" font-weight="600">Draft</text>
+    <text x="1080" y="633" fill="#245bd7" font-size="14" font-weight="600">Draft</text>
+  </g>
+</svg>
