@@ -1,0 +1,14 @@
+{
+  "name": "duepilot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Receivables workspace for service businesses",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env --watch server.ts",
+    "start": "node --env-file-if-exists=.env server.ts",
+    "build:site": "node build-site.ts",
+    "test": "node --test tests/*.test.ts"
+  }
+}
